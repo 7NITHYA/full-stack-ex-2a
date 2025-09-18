@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Delivery</title>
+  <style>
+    body { font-family: Arial; background: #f8f8f8; }
+    header { background: tomato; color: white; padding: 20px; text-align: center; }
+    .menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 20px; }
+    .item { background: white; padding: 15px; border-radius: 8px; text-align: center; }
+    button { background: tomato; color: white; border: none; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Food Delivery Website</h1>
+  </header>
+
+  <div class="menu">
+    <div class="item">
+      <h3>Pizza</h3>
+      <p>$10</p>
+      <button>Order Now</button>
+    </div>
+    <div class="item">
+      <h3>Burger</h3>
+      <p>$6</p>
+      <button>Order Now</button>
+    </div>
+    <div class="item">
+      <h3>Pasta</h3>
+      <p>$8</p>
+      <button>Order Now</button>
+    </div>
+  </div>
+
+</body>
+</html>
